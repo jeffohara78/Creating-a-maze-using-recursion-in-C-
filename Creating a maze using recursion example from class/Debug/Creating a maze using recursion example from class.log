@@ -1,0 +1,5 @@
+﻿  Creating a maze using recursion example from class.cpp
+C:\Users\Jeff\source\repos\Creating a maze using recursion example from class\Creating a maze using recursion example from class\Creating a maze using recursion example from class.cpp(31,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\Jeff\source\repos\Creating a maze using recursion example from class\Creating a maze using recursion example from class\Creating a maze using recursion example from class.cpp(35,6): warning C4101: 'userInput2': unreferenced local variable
+C:\Users\Jeff\source\repos\Creating a maze using recursion example from class\Creating a maze using recursion example from class\Creating a maze using recursion example from class.cpp(34,6): warning C4101: 'userInput1': unreferenced local variable
+  Creating a maze using recursion example from class.vcxproj -> C:\Users\Jeff\source\repos\Creating a maze using recursion example from class\Debug\Creating a maze using recursion example from class.exe
